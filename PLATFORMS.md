@@ -18,6 +18,7 @@ Last updated: 2026-11-21 (site launched)
 | GoDaddy | Domain name and DNS for clearpathui.com | Your existing plan | Your GoDaddy account | Points to Netlify (`www` record still to update) |
 | Microsoft 365 (through GoDaddy) | info@clearpathui.com mailbox | Your existing plan | Your Microsoft 365 / GoDaddy account | Live |
 | GitHub | Stores the website code and its history | Free | Clearpathpages | Private repo, `main` branch |
+| GitHub Pages (sample sites) | Hosts the two fictional sample sites linked from `work.html`: clearpathpages.github.io/kaiyo-salon-demo, /petal-polish-demo and /polar-point-air-demo | Free | Clearpathpages | Public repos `kaiyo-salon-demo`, `petal-polish-demo`, `polar-point-air-demo`; source in `website-demo-kit/samples/`, published 2026-12-09 |
 | Netlify | Hosts the website, deploys automatically from GitHub, free HTTPS | Free (Starter) | Your Netlify account (GitHub login) | Live at https://www.clearpathui.com since 2026-11-21 |
 
 ## Details
