@@ -33,7 +33,7 @@
     toggle.addEventListener('click', function () { setOpen(!links.classList.contains('open')); });
     links.addEventListener('click', function (e) { if (e.target.closest('a')) setOpen(false); });
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape') setOpen(false); });
-    window.addEventListener('resize', function () { if (window.innerWidth > 820) setOpen(false); });
+    window.addEventListener('resize', function () { if (window.innerWidth > 980) setOpen(false); });
   }
 
   // Reveal on scroll
