@@ -351,6 +351,9 @@ h1 em, h2 em {
 .service-card a.service-media { display: block; }
 .service-card a.service-media img { object-position: top; }
 .sample-note { margin-top: 28px; }
+.services-grid.samples-3 { grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 980px) { .services-grid.samples-3 { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 720px) { .services-grid.samples-3 { grid-template-columns: 1fr; } }
 .feature-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
 .why-item.feature { flex-direction: column; gap: 14px; padding: 26px; }
 .price-strip { display: grid; grid-template-columns: repeat(3, 1fr) auto; gap: 24px; align-items: center; padding: 28px 32px; border-radius: 22px; background: var(--surface); border: 1px solid var(--line); box-shadow: var(--shadow); }
