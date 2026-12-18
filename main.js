@@ -193,7 +193,7 @@
     }).catch(function () {
       setLoading(false);
       showError('Sorry, something went wrong sending your request. You can <a href="' + mailtoLink(data) +
-        '">send it by email instead</a> or call <a href="tel:+19544482490">(954) 448-2490</a>.');
+        '">send it by email instead</a> or call <a href="tel:+19546883966">(954) 688-3966</a>.');
     }).finally(function () { clearTimeout(timer); });
   });
 
